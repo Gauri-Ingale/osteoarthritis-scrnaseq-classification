@@ -1,6 +1,5 @@
 
-# DSG Final Project Submission: Machine Learning based approach for Osteoarthritis Classification Using Single-cell RNA Sequencing
-
+# # Machine Learning-Based Osteoarthritis Classification Using Single-Cell RNA Sequencing
 This project involves the preliminary analysis and modeling of single-cell RNA seq dataset for Osteoarthritis-Specific prediction or classification. The pipeline is structured into two Jupyter notebooks:
 
 1. `DSG_Preliminary.ipynb`: Handles data loading, preprocessing, exploratory data analysis, and feature preparation.
