@@ -126,7 +126,4 @@ pip install pandas numpy matplotlib seaborn scikit-learn xgboost autogluon light
 
 ---
 
-## ✍️ Author
-
-Developed by Group_2 {Nilabja Bhattacharjee:PhD24213, Raidhani Shome:PhD24211, Sanjana Agarwal:MT24225, Shweta Yadav:MT24311}.
 
